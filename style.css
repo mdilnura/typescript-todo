@@ -1,0 +1,132 @@
+/* josefin-sans-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Josefin Sans";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/josefin-sans-v33-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Josefin Sans";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/josefin-sans-v33-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 400;
+  background: #1a3581;
+  position: relative;
+}
+
+.container {
+  width: 540px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.todo {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  left: 0;
+}
+
+header {
+  background-image: url("images/bg-desktop-light.jpg");
+  background-size: cover;
+  height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.title {
+  margin-top: 70px;
+  margin-bottom: 48px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: 15px;
+}
+
+.todo-input-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+#todo-input {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 24px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  width: 457px;
+  font-size: 18px;
+  color: #9495a5;
+  background-color: #fff;
+}
+
+#add-btn {
+  padding: 20px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  color: #51525a;
+  background-color: #fff;
+  font-size: 18px;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+
+  li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #71727d;
+  }
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9fafb;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.todo-item span.done {
+  text-decoration: line-through;
+  color: #999;
+}
